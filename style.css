@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.box {
+  border: 1px solid red;
+  height: 140px;
+  width: 140px;
+  margin: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  gap: 15px;
+}
